@@ -55,8 +55,8 @@ __TOC__
 | 미정
 |-
 | ㄱㄷ
-| 
-| 미정
+| union type match
+| 편입 예정
 |-
 | ㄱㄹ
 | bind
